@@ -1,0 +1,9 @@
+    body{
+        font-family: 'Courier New', Courier, monospace;
+        }
+    .box{
+        border: 2px solid navy;
+        background-color: lightgreen;
+        padding: 5px;
+        margin: 2rem;
+        }
